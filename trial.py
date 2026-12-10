@@ -74,6 +74,7 @@ if __name__ == "__main__":
                 results = summarize(source, args.seed)
             writer = csv.writer(sys.stdout)
             writer.writerow(["contrast", "blocks", "estimate", "bootstrap_low_95", "bootstrap_high_95"])
-            writer.writerows(results)
+            for label, blocks, *numbers in results:
+                writer.writerow([label, blocks, *(format(round(n, 9) + 0.0, ".6g") for n in numbers)])
     except (OSError, TypeError, ValueError, csv.Error) as exc:
         parser.exit(2, f"{exc}\n")
