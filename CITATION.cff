@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the version you used."
+title: "Tray Brush — Oasis Agritech plant research kit"
+type: software
+authors:
+  - name: "Oasis Agritech"
+repository-code: "https://github.com/oasisagritech/oasis-tray-brush"
+url: "https://oasisagritech.org/products/tray-brush/"
+license: MIT
