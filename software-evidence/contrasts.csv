@@ -1,0 +1,3 @@
+contrast,blocks,estimate,bootstrap_low_95,bootstrap_high_95
+five_minus_sham,8,1.225,1.14375,1.30625
+ten_minus_sham,8,2.45,2.2875,2.6125

@@ -1,0 +1,59 @@
+$ python -m pytest -p no:cacheprovider -q -rA
+
+.........                                                             [100%]
+=================================== PASSES ====================================
+_________________________ HandWorkedValues.test_cases _________________________
+---------------------------- Captured stdout call -----------------------------
+uuu
+=========================== short test summary info ===========================
+PASSED test_kit.py::KitTests::test_bad_data
+PASSED test_kit.py::KitTests::test_complete_blocks
+PASSED test_kit.py::KitTests::test_example
+PASSED test_more.py::HandWorkedValues::test_cases
+PASSED test_more.py::BrowserMatchesPython::test_calculator_agrees
+PASSED test_more.py::AllocationAndSummary::test_allocation_is_balanced_and_reproducible
+PASSED test_more.py::AllocationAndSummary::test_missing_outcome_is_rejected
+PASSED test_more.py::AllocationAndSummary::test_printed_summary_is_rounded
+PASSED test_more.py::AllocationAndSummary::test_summary_interval_brackets_estimate
+9 passed, 3 subtests passed in 1.03s
+
+$ python analyze.py example.csv
+
+record_id,height_gain_mm,injury_pct,delivered_passes
+synthetic-01,6,2.5,5
+
+$ python trial.py allocate --seed 2026
+
+block,unit_id,arm,outcome
+1,B01-U01,ten,
+1,B01-U02,five,
+1,B01-U03,sham,
+2,B02-U01,five,
+2,B02-U02,sham,
+2,B02-U03,ten,
+3,B03-U01,ten,
+3,B03-U02,five,
+3,B03-U03,sham,
+4,B04-U01,sham,
+4,B04-U02,five,
+4,B04-U03,ten,
+5,B05-U01,sham,
+5,B05-U02,five,
+5,B05-U03,ten,
+6,B06-U01,five,
+6,B06-U02,ten,
+6,B06-U03,sham,
+7,B07-U01,five,
+7,B07-U02,sham,
+7,B07-U03,ten,
+8,B08-U01,ten,
+8,B08-U02,five,
+8,B08-U03,sham,
+
+$ python trial.py summarize synthetic-trial.csv
+
+contrast,blocks,estimate,bootstrap_low_95,bootstrap_high_95
+five_minus_sham,8,1.225,1.14375,1.30625
+ten_minus_sham,8,2.45,2.2875,2.6125
+
+Result: 9 passed

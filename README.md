@@ -1,12 +1,14 @@
 # Tray Brush
 
+**Software prototype (TRL 3)** · Tray response calculation. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+
 A height-adjustable hand bar applies a counted number of passes over a plug tray. A ruler, a stem gauge and a tally of damaged plants let a nursery judge the tradeoff before motorising the bar.
 
 **Can a nursery shorten stretched tomato plugs without increasing the share it must discard?** [Product page](https://oasisagritech.org/products/tray-brush/) · [Study page](https://oasisagritech.org/studies/plant-senses/tray-brush/) · [Research programme](https://oasisagritech.org/studies/plant-senses/)
 
 ## Current evidence
 
-Research instrument concept with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
+Research instrument with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
 
 ## Assemble the first bench
 
@@ -43,7 +45,7 @@ Lower height alone cannot establish higher stem strength, transplant survival or
 
 ## Cite
 
-Haddad H. (2026). Tray Brush v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072111
+Haddad H. (2026). Tray Brush v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072111
 
 This DOI always resolves to the latest archived version.
 
