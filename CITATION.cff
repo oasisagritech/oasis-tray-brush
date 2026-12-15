@@ -3,10 +3,12 @@ cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
 title: 'Tray Brush: counted mechanical brushing of tomato transplant plugs'
-abstract: Tray Brush software prototype for tray response calculation. The example gave 6 mm growth, 2.5%
-  injury and five passes. The browser calculation and Python agreed on 300 generated inputs. Allocation
-  and the separate blocked trial summary ran from the command line. Physical calibration and field validation
-  are pending.
+abstract: 'A height-adjustable hand bar applies a counted number of brushing passes over tomato plug trays,
+  with height, pass count and plug damage recorded, for a dose pilot of mechanical conditioning in a transplant
+  nursery. The kit holds offline analysis and trial-allocation software, a study protocol, an annotated
+  bibliography and a parts list. It is a research concept: the software has passed automated tests on
+  synthetic data only, and hardware calibration, plant trials and field performance have not been verified.
+  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
 authors:
 - given-names: Hicham
   family-names: Haddad
