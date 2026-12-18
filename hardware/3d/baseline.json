@@ -1,0 +1,42 @@
+{
+  "carriage-left": {
+    "volume": 19800.2,
+    "bed_area": 664.2,
+    "overhang": 1315.8,
+    "size": [
+      60.0,
+      26.0,
+      60.0
+    ]
+  },
+  "carriage-right": {
+    "volume": 19800.2,
+    "bed_area": 664.2,
+    "overhang": 1315.8,
+    "size": [
+      60.0,
+      26.0,
+      60.0
+    ]
+  },
+  "slider-a": {
+    "volume": 4659.9,
+    "bed_area": 321.6,
+    "overhang": 299.0,
+    "size": [
+      13.4,
+      24.0,
+      24.0
+    ]
+  },
+  "slider-b": {
+    "volume": 4659.9,
+    "bed_area": 321.6,
+    "overhang": 299.0,
+    "size": [
+      13.4,
+      24.0,
+      24.0
+    ]
+  }
+}

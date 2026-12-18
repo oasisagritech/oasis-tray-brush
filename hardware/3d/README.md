@@ -6,12 +6,15 @@ Height-adjustable end carriages for the brushing bar. Two carriages ride on the 
 
 Source: `tray-brush.scad` (OpenSCAD 2021.01 or later). Board and sensor sizes are nominal: measure yours and edit the source before printing.
 
-| File | Size X × Y × Z (mm) |
-|---|---|
-| `stl/carriage-left.stl` | 60 × 26 × 60 |
-| `stl/carriage-right.stl` | 60 × 26 × 60 |
-| `stl/slider-a.stl` | 13.4 × 24 × 24 |
-| `stl/slider-b.stl` | 13.4 × 24 × 24 |
+| File | Size X × Y × Z (mm) | Solid volume, before (cm³) | Revision 3 (cm³) | Saved |
+|---|---|---|---|---|
+| `stl/carriage-left.stl` | 60 × 26 × 60 | 19.8 | 16.7 | 16% |
+| `stl/carriage-right.stl` | 60 × 26 × 60 | 19.8 | 16.7 | 16% |
+| `stl/slider-a.stl` | 13.4 × 24 × 24 | 4.7 | 4.6 | 2% |
+| `stl/slider-b.stl` | 13.4 × 24 × 24 | 4.7 | 4.6 | 2% |
+| **All** | | 48.9 | 42.4 | 13% |
+
+**Revision 3 (2026-12-18).** Carriages: softened base and tower, pointed windows in the tower cheeks below the pin columns, a pocket under the slider channel and a chamfered channel roof (8 mm bridge instead of 14 mm). Sliders: rounded top edges and a chamfered bed edge. Hole sizes and positions, seats, fits and overall sizes are unchanged (checked with `parts_check.json` and the shared checker); about 13% less plastic overall. Status is unchanged: CAD only, not sliced or printed.
 
 3D view: https://oasisagritech.org/designs/tray-brush/
 
