@@ -16,6 +16,12 @@ Source: `tray-brush.scad` (OpenSCAD 2021.01 or later). Board and sensor sizes ar
 
 **Revision 3 (2026-12-18).** Carriages: softened base and tower, pointed windows in the tower cheeks below the pin columns, a pocket under the slider channel and a chamfered channel roof (8 mm bridge instead of 14 mm). Sliders: rounded top edges and a chamfered bed edge. Hole sizes and positions, seats, fits and overall sizes are unchanged (checked with `parts_check.json` and the shared checker); about 13% less plastic overall. Status is unchanged: CAD only, not sliced or printed.
 
+## Printing
+
+- Stage 1, bench and demo: PLA+, indoors only. It softens at about 55–60 °C: never outdoors or in a barn, and never left in a parked vehicle or closed trunk in a warm climate.
+- Stage 2, field trial, once the geometry is settled: ASA for sun and barns, or PETG for shade. Set `material_profile` to `ASA_FIELD` or `PETG_FIELD` and export again; the STL files are `PLA_BENCH`.
+- Guide: https://oasisagritech.org/designs/print-guide/
+
 3D view: https://oasisagritech.org/designs/tray-brush/
 
 Licence: CERN-OHL-P-2.0 (hardware).

@@ -32,11 +32,11 @@ module bar_slider() {
   }
 }
 
-if (part == "carriage-left") carriage();
-if (part == "carriage-right") carriage();
-if (part == "slider-a") bar_slider();
-if (part == "slider-b") bar_slider();
-if (part == "all") {
+mat_scale() if (part == "carriage-left") carriage();
+mat_scale() if (part == "carriage-right") carriage();
+mat_scale() if (part == "slider-a") bar_slider();
+mat_scale() if (part == "slider-b") bar_slider();
+mat_scale() if (part == "all") {
   translate([0, 0, 0]) carriage();
   translate([0, 40, 0]) carriage();
   translate([80, 0, 0]) bar_slider();
