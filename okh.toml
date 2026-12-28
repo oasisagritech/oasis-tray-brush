@@ -1,0 +1,71 @@
+# SPDX-FileCopyrightText: 2026 Hicham Haddad (Oasis Agritech)
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Open Know-How (OKH) manifest, format v2.4 from the Internet of Production Alliance
+# (https://github.com/iop-alliance/OpenKnowHow). It lists, in machine-readable form, where the
+# documentation that DIN SPEC 3105-1 and the OSHWA definition ask for lives in this repository,
+# so that open hardware search engines and reviewers can find it.
+
+okhv = "2.4"
+name = "Tray Brush"
+repo = "https://github.com/oasisagritech/oasis-tray-brush"
+version = "0.2.0"
+release = "https://doi.org/10.5281/zenodo.25072111"
+license = "MIT AND CERN-OHL-P-2.0 AND CC-BY-4.0"
+licensor = "Hicham Haddad (Oasis Agritech) <info@oasisagritech.org>"
+organization = "Oasis Agritech"
+function = "A height-adjustable bar brushes a tomato plug tray a counted number of times. A ruler and a damage tally show whether stretched plugs get shorter without raising the share the nursery must discard. Research design at technology readiness level 2: not yet field-tested."
+documentation-language = "en"
+technology-readiness-level = "OTRL-2"
+documentation-readiness-level = "ODRL-2"
+publication = "https://doi.org/10.5281/zenodo.25072111"
+readme = "README.md"
+contribution-guide = ".github/CONTRIBUTING.md"
+bom = "parts.csv"
+manufacturing-instructions = "hardware/3d/README.md"
+user-manual = "STUDY.md"
+source = ["hardware/3d/oasis_lib.scad", "hardware/3d/tray-brush.scad"]
+
+[[image]]
+location = "hardware/3d/preview.png"
+depicts = "Preview of the Tray Brush design"
+
+[[part]]
+name = "carriage left"
+tsdc = "3DP"
+export = ["hardware/3d/stl/carriage-left.stl"]
+[part.outer-dimensions]
+width = 60.0
+depth = 26.0
+height = 60.0
+
+[[part]]
+name = "carriage right"
+tsdc = "3DP"
+export = ["hardware/3d/stl/carriage-right.stl"]
+[part.outer-dimensions]
+width = 60.0
+depth = 26.0
+height = 60.0
+
+[[part]]
+name = "slider a"
+tsdc = "3DP"
+export = ["hardware/3d/stl/slider-a.stl"]
+[part.outer-dimensions]
+width = 13.4
+depth = 24.0
+height = 24.0
+
+[[part]]
+name = "slider b"
+tsdc = "3DP"
+export = ["hardware/3d/stl/slider-b.stl"]
+[part.outer-dimensions]
+width = 13.4
+depth = 24.0
+height = 24.0
+
+[[software]]
+release = "https://doi.org/10.5281/zenodo.25072111"
+installation-guide = "README.md"
