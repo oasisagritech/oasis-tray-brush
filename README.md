@@ -45,7 +45,7 @@ Lower height alone cannot establish higher stem strength, transplant survival or
 
 ## Cite
 
-Haddad H. (2026). Tray Brush v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072111
+Haddad H. (2026). Tray Brush v0.3.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072111
 
 This DOI always resolves to the latest archived version.
 
